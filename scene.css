@@ -47,6 +47,8 @@ button,a {position:absolute;appearance:none;-webkit-appearance:none;touch-action
   [data-state="shattering"] .cover {animation:unwrap .5s .44s ease-out both}
   [data-state="shattering"] :is(.radiance,.prize) {animation:illuminate .32s .58s both}
 }
+.greeting {position:absolute;inset:auto 0 1%;margin:0;text-align:center;pointer-events:none;color:#ffebc5;font:italic clamp(18px,min(7vw,6vh),38px)/1.1 Georgia,serif;text-shadow:0 1px 12px #ecb37055}
+body:not([data-step="3"]) .greeting {display:none}
 @keyframes drift {0% {transform:translate(0,0)}50% {transform:translate(4px,30px)}100% {transform:translate(0,60px)}}
 @keyframes eddy-left {28% {transform:translate(-12px,-12px)}65% {transform:translate(4px,-5px)}}
 @keyframes eddy-right {28% {transform:translate(15px,-15px)}65% {transform:translate(-5px,-6px)}}
