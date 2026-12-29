@@ -1,0 +1,3 @@
+# A local gift is not a Pages asset.
+*.zip
+.DS_Store

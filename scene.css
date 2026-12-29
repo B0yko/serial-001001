@@ -30,8 +30,10 @@ button,a {position:absolute;appearance:none;-webkit-appearance:none;touch-action
 [data-step="3"] :is(#winter,#shell,#snow) {opacity:0}
 [data-step="3"] #flight,.final-pose {transform:translate(200px,191px) scale(1.65)}
 [data-step="3"] .cover {transform:translate(-13px,-42px) rotate(-12deg)}
-[data-step="3"] :is(.prize,.radiance,.remnants) {opacity:1}
-[data-state="open"] #flight > :not(.radiance) {display:none}
+[data-step="3"] :is(.radiance,.remnants), [data-gift] .prize {opacity:1}
+/* Only a live link replaces the original box with its clickable copy. */
+[data-gift] #flight > :not(.radiance) {display:none}
+noscript {position:absolute;bottom:0;padding:0 12px;color:#ffebc5;text-align:center}
 #shards path {transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:no-preference) {
   body:not([data-step="3"]) .near {animation:drift 5s linear infinite}
@@ -45,7 +47,7 @@ button,a {position:absolute;appearance:none;-webkit-appearance:none;touch-action
   [data-state="shattering"] #shards path {animation:scatter .72s cubic-bezier(.16,.54,.42,1) both}
   [data-state="shattering"] #flight {animation:lift .85s cubic-bezier(.21,.64,.27,1) both}
   [data-state="shattering"] .cover {animation:unwrap .5s .44s ease-out both}
-  [data-state="shattering"] :is(.radiance,.prize) {animation:illuminate .32s .58s both}
+  [data-state="shattering"] .radiance {animation:illuminate .32s .58s both}
 }
 .greeting {position:absolute;inset:auto 0 1%;margin:0;text-align:center;pointer-events:none;color:#ffebc5;font:italic clamp(18px,min(7vw,6vh),38px)/1.1 Georgia,serif;text-shadow:0 1px 12px #ecb37055}
 body:not([data-step="3"]) .greeting {display:none}
